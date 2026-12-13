@@ -1,0 +1,10 @@
+{
+	"name": "avenvail",
+	"requestURL": "https://your-avenvail-host.com/api/v1/uploads",
+	"headers": {
+		"Authorization": "Bearer API_KEY"
+	},
+	"fileFormName": "file",
+	"requestBodyType": "multipartFormData",
+	"responseURL": "{{url}}"
+}
